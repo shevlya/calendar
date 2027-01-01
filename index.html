@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Год-календарь 2027 — Автостопом по Галактике</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <h1>Год-календарь «Автостопом по Галактике»</h1>
+        <div class="controls">
+            <div class="year-box">
+                <label for="yearSelect">Год:</label>
+                <select id="yearSelect" aria-label="Выбор года"></select>
+            </div>
+            <button id="boneButton" class="bone-btn" type="button" title="Бросить кость — получить случайный фрагмент">
+                <span class="bone-emoji">🦴</span> Бросить кость
+            </button>
+        </div>
+    </header>
+
+    <main id="monthsGrid" class="months-grid" aria-label="Месяцы"></main>
+
+    <div id="monthOverlay" class="overlay hidden">
+        <div id="monthPopup" class="popup month-popup" role="dialog" aria-modal="true">
+            <div class="month-nav">
+                <button id="prevMonth" class="nav-btn" type="button">← Предыдущий месяц</button>
+                <button id="nextMonth" class="nav-btn" type="button">Следующий месяц →</button>
+            </div>
+            <div id="monthContent"></div>
+        </div>
+    </div>
+
+    <div id="dayOverlay" class="overlay hidden">
+        <div id="dayPopup" class="popup day-popup" role="dialog" aria-modal="true">
+            <div id="dayContent"></div>
+        </div>
+    </div>
+
+    <div id="surpriseOverlay" class="overlay hidden">
+        <div id="surprisePopup" class="popup day-popup surprise-popup" role="dialog" aria-modal="true">
+            <div id="surpriseContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
